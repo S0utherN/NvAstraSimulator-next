@@ -4,4 +4,6 @@ https://s0uthern.github.io/NvAstraSimulator-next/sw.js
 https://s0uthern.github.io/NvAstraSimulator-next/app.webmanifest
 https://s0uthern.github.io/NvAstraSimulator-next/about.html
 https://s0uthern.github.io/NvAstraSimulator-next/about-en.html
+https://s0uthern.github.io/NvAstraSimulator-next/selftest.html
+https://s0uthern.github.io/NvAstraSimulator-next/devicetest.html
 https://s0uthern.github.io/NvAstraSimulator-next/hosting.json

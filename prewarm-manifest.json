@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "definition": "unique response body bytes, no Content-Encoding; headers/TLS excluded",
-  "totalBytes": 16002185,
+  "totalBytes": 16034349,
   "files": [
     {
       "bundle": "app",
@@ -29,26 +29,26 @@
     },
     {
       "bundle": "app",
-      "path": "assets/FilterBench-DqeEdDYf.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/FilterBench-DqeEdDYf.js",
+      "path": "assets/FilterBench-CK5RI1S-.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/FilterBench-CK5RI1S-.js",
       "bytes": 18821
     },
     {
       "bundle": "app",
-      "path": "assets/GearAdvice-CL0EqcjS.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/GearAdvice-CL0EqcjS.js",
+      "path": "assets/GearAdvice-CWiSuoVo.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/GearAdvice-CWiSuoVo.js",
       "bytes": 14504
     },
     {
       "bundle": "app",
-      "path": "assets/GlobalSettings-l7b_nBZt.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/GlobalSettings-l7b_nBZt.js",
-      "bytes": 17624
+      "path": "assets/GlobalSettings-CIP_a736.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/GlobalSettings-CIP_a736.js",
+      "bytes": 17775
     },
     {
       "bundle": "app",
-      "path": "assets/HelpDrawer-A7FANHW-.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/HelpDrawer-A7FANHW-.js",
+      "path": "assets/HelpDrawer-BH6eCKGQ.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/HelpDrawer-BH6eCKGQ.js",
       "bytes": 1698
     },
     {
@@ -59,39 +59,39 @@
     },
     {
       "bundle": "app",
-      "path": "assets/Onboarding-lNZUiklp.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/Onboarding-lNZUiklp.js",
-      "bytes": 15250
+      "path": "assets/Onboarding-BolI63cc.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/Onboarding-BolI63cc.js",
+      "bytes": 15242
     },
     {
       "bundle": "app",
-      "path": "assets/SkyAssistSettings-K6Wl_pkN.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/SkyAssistSettings-K6Wl_pkN.js",
+      "path": "assets/SkyAssistSettings-CFwhYxX1.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/SkyAssistSettings-CFwhYxX1.js",
       "bytes": 6146
     },
     {
       "bundle": "app",
-      "path": "assets/SkyAtlasDrawer-CZbS6sGu.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/SkyAtlasDrawer-CZbS6sGu.js",
+      "path": "assets/SkyAtlasDrawer-D0SCrp0u.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/SkyAtlasDrawer-D0SCrp0u.js",
       "bytes": 104336
     },
     {
       "bundle": "app",
-      "path": "assets/TransientControls-D3budDsl.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/TransientControls-D3budDsl.js",
+      "path": "assets/TransientControls-BcQgS1UB.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/TransientControls-BcQgS1UB.js",
       "bytes": 9799
     },
     {
       "bundle": "app",
-      "path": "assets/VerifyPanel-ZacCIiau.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/VerifyPanel-ZacCIiau.js",
-      "bytes": 26409
+      "path": "assets/VerifyPanel-C10E5dKF.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/VerifyPanel-C10E5dKF.js",
+      "bytes": 26285
     },
     {
       "bundle": "app",
-      "path": "assets/app-CYZl20XI.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/app-CYZl20XI.js",
-      "bytes": 11688
+      "path": "assets/app-DvLVizhV.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/app-DvLVizhV.js",
+      "bytes": 11980
     },
     {
       "bundle": "app",
@@ -107,9 +107,9 @@
     },
     {
       "bundle": "app",
-      "path": "assets/aurora-probe.worker-BRJQipcx.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/aurora-probe.worker-BRJQipcx.js",
-      "bytes": 245181
+      "path": "assets/aurora-probe.worker-QTZtnVZO.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/aurora-probe.worker-QTZtnVZO.js",
+      "bytes": 245665
     },
     {
       "bundle": "app",
@@ -119,8 +119,8 @@
     },
     {
       "bundle": "app",
-      "path": "assets/axis-response-COj5-vVm.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/axis-response-COj5-vVm.js",
+      "path": "assets/axis-response-41dhBCvc.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/axis-response-41dhBCvc.js",
       "bytes": 352
     },
     {
@@ -137,21 +137,21 @@
     },
     {
       "bundle": "app",
-      "path": "assets/boot-CeLODRMW.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/boot-CeLODRMW.js",
-      "bytes": 1423312
+      "path": "assets/boot-CqvB-nDz.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/boot-CqvB-nDz.js",
+      "bytes": 1390630
     },
     {
       "bundle": "app",
-      "path": "assets/boot-CjmHkb5v.css",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/boot-CjmHkb5v.css",
-      "bytes": 166112
+      "path": "assets/boot-UowZQFb2.css",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/boot-UowZQFb2.css",
+      "bytes": 166373
     },
     {
       "bundle": "app",
-      "path": "assets/changelog-Bud3n5Nr.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/changelog-Bud3n5Nr.js",
-      "bytes": 22131
+      "path": "assets/changelog-D6xHEfaB.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/changelog-D6xHEfaB.js",
+      "bytes": 22897
     },
     {
       "bundle": "app",
@@ -161,9 +161,15 @@
     },
     {
       "bundle": "app",
-      "path": "assets/error-log-BxPj6xjg.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/error-log-BxPj6xjg.js",
-      "bytes": 1858
+      "path": "assets/constellations-Xk7f2Cv9.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/constellations-Xk7f2Cv9.js",
+      "bytes": 56211
+    },
+    {
+      "bundle": "app",
+      "path": "assets/error-log-DhUS3DG9.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/error-log-DhUS3DG9.js",
+      "bytes": 2568
     },
     {
       "bundle": "app",
@@ -185,9 +191,9 @@
     },
     {
       "bundle": "app",
-      "path": "assets/hosting-De7tWjeQ.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/hosting-De7tWjeQ.js",
-      "bytes": 11265
+      "path": "assets/hosting-jKHxyU-4.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/hosting-jKHxyU-4.js",
+      "bytes": 12488
     },
     {
       "bundle": "app",
@@ -197,9 +203,9 @@
     },
     {
       "bundle": "app",
-      "path": "assets/i18n-en-CjuoJqD1.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/i18n-en-CjuoJqD1.js",
-      "bytes": 312194
+      "path": "assets/i18n-en-DtWWbele.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/i18n-en-DtWWbele.js",
+      "bytes": 313828
     },
     {
       "bundle": "app",
@@ -257,8 +263,8 @@
     },
     {
       "bundle": "app",
-      "path": "assets/lessons-CEVoMOBf.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/lessons-CEVoMOBf.js",
+      "path": "assets/lessons-DIOeq_Il.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/lessons-DIOeq_Il.js",
       "bytes": 16480
     },
     {
@@ -305,9 +311,9 @@
     },
     {
       "bundle": "app",
-      "path": "assets/sky-worker-BAvNgbvE.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/sky-worker-BAvNgbvE.js",
-      "bytes": 21243
+      "path": "assets/sky-worker-5o6UrSZF.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/sky-worker-5o6UrSZF.js",
+      "bytes": 22009
     },
     {
       "bundle": "app",
@@ -317,27 +323,27 @@
     },
     {
       "bundle": "app",
-      "path": "assets/snapshot-card-CN4XYeHn.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/snapshot-card-CN4XYeHn.js",
+      "path": "assets/snapshot-card-BnkmX7Bk.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/snapshot-card-BnkmX7Bk.js",
       "bytes": 6272
     },
     {
       "bundle": "app",
-      "path": "assets/snapshot-sheet-bXd8vPvq.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/snapshot-sheet-bXd8vPvq.js",
-      "bytes": 61623
+      "path": "assets/snapshot-sheet-CAyK9gQj.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/snapshot-sheet-CAyK9gQj.js",
+      "bytes": 61511
     },
     {
       "bundle": "app",
-      "path": "assets/snapshot-station-BlxtFoVE.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/snapshot-station-BlxtFoVE.js",
+      "path": "assets/snapshot-station-DKDNOr1h.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/snapshot-station-DKDNOr1h.js",
       "bytes": 21409
     },
     {
       "bundle": "app",
-      "path": "assets/spectral-worker-1BruCxjC.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/spectral-worker-1BruCxjC.js",
-      "bytes": 88260
+      "path": "assets/spectral-worker-tb937qSv.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/spectral-worker-tb937qSv.js",
+      "bytes": 88473
     },
     {
       "bundle": "app",
@@ -371,9 +377,9 @@
     },
     {
       "bundle": "app",
-      "path": "assets/transient-probe-6C-Jp2lA.js",
-      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/transient-probe-6C-Jp2lA.js",
-      "bytes": 20988
+      "path": "assets/transient-probe-KMeBgYxB.js",
+      "url": "https://s0uthern.github.io/NvAstraSimulator-next/assets/transient-probe-KMeBgYxB.js",
+      "bytes": 21050
     },
     {
       "bundle": "app",
@@ -1819,13 +1825,13 @@
       "bundle": "app",
       "path": "product.json",
       "url": "https://s0uthern.github.io/NvAstraSimulator-next/product.json",
-      "bytes": 194
+      "bytes": 192
     },
     {
       "bundle": "app",
       "path": "sw.js",
       "url": "https://s0uthern.github.io/NvAstraSimulator-next/sw.js",
-      "bytes": 22545
+      "bytes": 24864
     }
   ]
 }
