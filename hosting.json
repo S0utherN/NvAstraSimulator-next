@@ -3,14 +3,28 @@
   "packages": {
     "app": {
       "baseUrl": "./",
-      "manifest": "package-manifest.ab9d3f7805a5b32c.json",
-      "sha256": "ab9d3f7805a5b32ce2d5a156ca0aaaec7cce522358cdfff43cc644680fa5e520"
+      "manifest": "package-manifest.abc9d77f0f6d944c.json",
+      "sha256": "abc9d77f0f6d944c3cf9468cdba65086d50d34c155243ca44d6c03a8d7213b83"
     }
   },
   "routes": [
     {
       "prefix": "",
       "bundle": "app"
+    }
+  ],
+  "remote": [
+    {
+      "prefixes": [
+        "sky/pyramid-v1/",
+        "sky/stars-v1/",
+        "sky/stars-deep-v1/",
+        "sky/continuum-gaia-v1/",
+        "sky/galaxies-v1/",
+        "atlas8/"
+      ],
+      "baseUrl": "../NvAstraSky-1/",
+      "mirror": "https://s0uthern.github.io/NvAstraSky-1/"
     }
   ]
 }
