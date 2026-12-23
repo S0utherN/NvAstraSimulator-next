@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "kind": "iit-app-build",
   "source": {
-    "commit": "adfc4b3660063a5435e11dff1fa8e1e40825b903",
-    "sha256": "f1d03f1647c39c69c711b6490ca34ea26f51ffdba12e65cfd96f381a724dae0f",
+    "commit": "89e323f568c93f0859f5511a6ac9124eb2e9808b",
+    "sha256": "9a16da82fd437be6e41f1fcc53c642b134a546f7ab20e0c3158756ce03cdd899",
     "files": {
       "app.html": "a947327963d67c01d0502d8818f9612d686760c2b547168bfd1e0a78d2ffb7d4",
       "package-lock.json": "0aab2ca46943cd0e1bc67b54a1f9aadacfc2576f7ddcde7de23f68245fa46cee",
       "package.json": "c85a0ddb44536a51736da1112a383bb10ad2cb1beeb985fa7c8fd8c7208ad560",
-      "product.json": "fdc521e7700939536e00996f929417453ba8ce3afa4e1c6fdf7807495205b392",
+      "product.json": "89b405ee2d04e0ea1c653ce884ac03c01ceea10768d4dbad8b593356d1546a8a",
       "public/about-en.html": "7eb8475c841b500a3064ddbe5c97efc711b47127b220fc1f302f40751d199434",
       "public/about.html": "18d03f6977f66a167813d0f9330bacaae114fd7a91f8207efeaee8440d7314b1",
       "public/app.webmanifest": "beaf56e5ed3be4785fc1d88dccdc1e767079cea0c0492e60e56443df6c2c88e8",
@@ -169,7 +169,7 @@
       "scripts/check-eyepiece.mjs": "20d242250052a65e905348eaf2589444201ecdb4d0625d05dfe07b1ff146599e",
       "scripts/check-i18n.mjs": "fe033927acbfc37b5e367060f46e51831b8332078fb5de3a6364b9805e17d8a4",
       "scripts/check-pages-export.mjs": "651c9bcebcce8a92e4ea3843826c06512f835998d52e528e38cb62a20d5a6592",
-      "scripts/check-pages.mjs": "a597dd2284d15e4e07b9f03dde2055741cc87a2a4ec28a76ecac605bf368b875",
+      "scripts/check-pages.mjs": "55c9fa8ed3b7e6f9cee091a1509887624d97a5fd8257df8d469d4565a1215fd7",
       "scripts/check-portable.mjs": "6826b07d125e169c8bdd7fb6e33b1e5197a575c30c67e72566da4a4e6072b9a4",
       "scripts/check-release.mjs": "58f1869a98dab2c2e014ecb56700b0ec9b24bb6f4da726c676c4b6bc3a5bf188",
       "scripts/check-simulator.mjs": "665abb8f58c8bf005ea0fa365118c359d541d5474810b8b5dfe98b6227261aa4",
@@ -218,8 +218,8 @@
       "scripts/lib/trace-worker-jobs.mjs": "73ffee1a17d2e0d75c0b7189c392a4cb69f18e95a5e0ab664d2bd4fb9e60eaca",
       "scripts/lib/transient-preview-page.mjs": "147274afddf98312424151b8c97d2f5b3d568b0fb80771cd10c7ac2687ec2148",
       "scripts/lib/transient-shader-page.mjs": "183bfcb611fa462916a70dfe430188db4d28478208f37b1d5b693fa9a846921f",
-      "scripts/lib/zone-curtain-build.d.mts": "864f3f18fa9ac0323ea311a0d682a7c00339a2e0b31886dbe8df508f1031d6fa",
-      "scripts/lib/zone-curtain-build.mjs": "57ee466070ce9ad1687280854e68a0d849835a298496a47ed1b3e720e3d02ad1",
+      "scripts/lib/zone-curtain-build.d.mts": "ee92048c55109988b7017f340c4bb7860eb78188609d8fc51f80ce94f3a3b031",
+      "scripts/lib/zone-curtain-build.mjs": "bbaa0f02fd025fd66d818a12e1da1b86346e90c3e9fda97f1b4fddf5e570012e",
       "scripts/lib/zone-demand-check.mjs": "8ab778b2df4689612e194256f82d8b899a40ea7f3366c644c775489679b0ce7d",
       "scripts/lib/zone-demand-live.mjs": "7d0c1c8e5aed63f24525a98eebf39017fef36a659183c2611f7ad8b62ef97a04",
       "scripts/lib/zone-demand-timer.mjs": "12072171ec554502222575ad3234f60c1e879270c7ead273735353b179817e94",
@@ -392,7 +392,7 @@
       "scripts/release-codec-verify.mjs": "45f3f682ae77841d448733f556ff8c5dcbbcc84c2eb5833a55f819dcbe503e20",
       "scripts/release-codec-worker.mjs": "0acdf73d9bc9e9ee494e5867d06c8e9cc608e30431a288f6ace7440c2f6bc02d",
       "scripts/release-codec.mjs": "bdb36026413c8056177e49ec26b880430d13e3088a6ddb2a55e0dd759aafa766",
-      "scripts/release.mjs": "2866fdb6c92565c443a9fcb28a731e9f066528e5e6bc00811a05728965c5fa0b",
+      "scripts/release.mjs": "3eeb72f891572572eb7c6d38c1bf833c701ead03709558c0cd10b2b2457eab81",
       "scripts/release/browser-qa.mjs": "97959a062d02da57df5301e0ddca02b373d839a3cf28ad6cca96f3fae86071e8",
       "scripts/release/cdn-lists.mjs": "d9ab6035e960bd866534d6d88e0d0699243a5371d6c638059a5298995ed5833e",
       "scripts/release/deployments.json": "8acfe5072e3f998036c1a005f84cbd54813ad38818d7c5a64a14a07dbd19244d",
@@ -400,7 +400,9 @@
       "scripts/release/staging-diff.mjs": "1749d38d0e9cfed6e468a2e9698a3192b7d99b4b727ef8fc90d19baf956e052d",
       "scripts/release/suites.json": "37f3b418b335b6cfc90da77cf672ad089aa73053a0ae7bd13c2d92b5797d92f6",
       "scripts/repin-allsky.mjs": "41759a1f70dd419ed035cb0c423470037b55deba75b9186b9e4f422d4ec10365",
-      "scripts/review/capture.mjs": "568ffdf64cfb35bd2716f15bf81e80ee99a42ecee1a79dd2530783c49501291b",
+      "scripts/review/aurora-fling.mjs": "605cf1b4fe0e40ae99999a14ab5f40bb5b1784113c5ec2f806a3123745d4f914",
+      "scripts/review/aurora-recovery.mjs": "5312107a20dc7a3574f51ffaf14ec0dee6f33d9bc9d646d918e10b7410a8cc50",
+      "scripts/review/capture.mjs": "09de0c6fe2722b868c77d63eafc2207932bdb652d7bef565dfa174837d324d36",
       "scripts/review/diag.mjs": "8ff7215dccb2b2082fe588ed5063cabcaba26099d49cdcede2557ad6be03684a",
       "scripts/review/inject-combine.mjs": "5a10b1aa6a5c8094b02e983cb9179ae743723bbeecf600e2dd39026b29ccd1d7",
       "scripts/review/inject-curves.mjs": "bba612c27b0da112c4574792afca0aa6f536f5c3dbcb62614a6685c3acab4cc7",
@@ -410,6 +412,7 @@
       "scripts/review/inject.mjs": "8f0a4c5c461010cbd1b5eed38a0587e973767271f6950746c1fc85106ff3b63d",
       "scripts/review/pack.mjs": "dfea072d519261e5868d5baa6a1d0ddc53ab2fb55924454ec1eb7e00b44fd19b",
       "scripts/review/README.md": "6d224bcf554dd8de2606bd36614b3d44c40ff32850a5e8ec6e8b9f5df4d7a70a",
+      "scripts/review/shots/aurora-redo-1222.json": "b32bbfccae0d3707171b262b21df1029dd318f35910e446b700fa0684cadbc76",
       "scripts/review/shots/aurora-zone.json": "1f97412b4856869bc9766673f28282611dd099a43edf83a6becf518ca86eb987",
       "scripts/review/shots/disp-white-lowlat.json": "221097c8850e23e5aac7c38c0e6b105a9f67d49e8e3894a3357f6f103ce53344",
       "scripts/review/shots/disp-white.json": "0d42cd74098d395d217d0617798b28b165351d28a1bb8697726bae067da94536",
@@ -423,10 +426,11 @@
       "scripts/sky-catalog-report.mjs": "997a50d66baeb222ec8d473308175dc21a8cd726162084189ade929347cb150f",
       "scripts/sky-catalog-sizes.mjs": "00cc84f61eb24fbf3a402e80f44f4bee4d47004a36d90bd55c16aa678358f616",
       "scripts/sky-catalog-thumbnails.mjs": "d19475f95ebc1f1c92b3895f4d0414018408b16d761769b5fcbc68f2d65d0ac3",
-      "scripts/sky-gpu-check/build.mjs": "123052aab3f92678ef687b3a2e9863b1588762fd0013576f06385c886d99607b",
+      "scripts/sky-gpu-check/build.mjs": "4c331b7199ae43d0954d988cb9c08ecb1f657dccb5420f8478b105cf05d22dbc",
+      "scripts/sky-gpu-check/entry-preview.mjs": "eabf891dbc739dff60c02bdb630adbf5c14afeda651b3b77a8ab004ff78d10c4",
       "scripts/sky-gpu-check/entry.mjs": "dfee21f0cbf670eaee8520258998f5082d1eae5bf2fab02c80a1e88672f894aa",
-      "scripts/sky-gpu-check/fixed-atlas.mjs": "9c8235300a029bb0ddef2b0f6766abe4743c9a9f4b3fa95c0aa1bcda14123c8a",
-      "scripts/sky-gpu-check/page.src.html": "32286ba21d4c02098d0670af56a86792ff4aba2f798de4656c599c13740bf424",
+      "scripts/sky-gpu-check/fixed-atlas.mjs": "c274722d01d9f9b157474ac7bbc2f39258e8583ddeab0ac5bd29d201fa72354a",
+      "scripts/sky-gpu-check/page.src.html": "213cd1854ad24263cfaecfae476fad04a07b408ffb4220982abb63c48e89aad2",
       "scripts/sky-gpu-check/read-atlas.mjs": "bf5db1c3dd5291b2e706f35f02751b0fa5f99999a81e2eb12b0f05ea1b2efe07",
       "scripts/sky-gpu-check/run.mjs": "e52fecc072647dfb8837648d86b93c5f970dc8852ac1d97d27bec6ae5b3acecb",
       "scripts/sky-overlays-data.mjs": "fae89fca56946db8b9a9c23dc4a0186c744fa8657e8bbb385886aebdad45e534",
@@ -572,7 +576,7 @@
       "src/app/App.tsx": "ee31349acf5070f86600617c548ac6c3215e0c3fdf6a4969002220d6f7d0c085",
       "src/app/boot.tsx": "343e2401cb3c97a1a3247ca9087ad789eb2ecdc6b641e41ddc7a574b101f9f50",
       "src/app/changelog-load.ts": "7b3d5700a891e74f15f509c893dd0947465725ff03b57b13cdb9dbf022f4aaef",
-      "src/app/changelog.ts": "4b1d76c7263fdb25ee60c2f4abc47b23a9a4e6a61db852d2c544211c75150252",
+      "src/app/changelog.ts": "98116d3e0bbff449f9d8f8b19481b15c78019e23e4896ec1f237ec747e50c6dd",
       "src/app/device.ts": "bacd42e7d104de0fcdab3cd3357f7d82facdb096f3caa1eb514584e91a0c385b",
       "src/app/error-log.ts": "3ccb4322d67802460026a6e18a5ab5b40cf1a78d4c817d8a6053787dc84dbf0d",
       "src/app/feature-failure.ts": "2b1f37f05d97e0fbda2b74fbbec1649659ef8ab690f45895684ecc7fbc437a17",
@@ -671,7 +675,7 @@
       "src/app/film/voxel-trial.ts": "8cbe0ebb1054eb52f97e295a8312dafa1b45a857444f5773e50d806e8f64b022",
       "src/app/film/voxels.ts": "a452040729bcc9831260b568bbcba484fa5544553408f6da746c2074e5e99908",
       "src/app/film/world.ts": "942f56351be5a3d89a1e0aaa8f0afb029b5948f1b5e104afc27af55f949e8795",
-      "src/app/flags.ts": "37a35b43b57ba584839c2e3b6e296520cd64fcd9a502fe4a50b17838b9c22845",
+      "src/app/flags.ts": "6b9d85df1badd800dc9f4b97f4e636fed26bffae26c865ae6e344a4449ed5bd6",
       "src/app/fonts/fonts.css": "29067cf481e8508fe9d9a89aa9cfc6a5516b54aab24afd33a4e705ccf3fbadda",
       "src/app/fonts/ibm-plex-mono-latin-400.woff2": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7",
       "src/app/fonts/ibm-plex-mono-latin-600.woff2": "0d1f0b8d0722224e32e9f28261bdc86c79115be73444ae5eceb73976a1bcdf83",
@@ -685,20 +689,35 @@
       "src/app/fonts/LICENSE-smiley-sans.txt": "a610016a1063fe6f87c9884471c09d4b26ed01de4e95ddd6a502ad405a240bc3",
       "src/app/gpu/atlas-images.ts": "8da91e29e2fc30925c27163576e020b9d185bd099cc44aa27691c63d083012d4",
       "src/app/gpu/atlas-source.ts": "76e40d96736ecb0ac50cb40ce4c67f3b53100bff14f454312d0a9f0d6dd46970",
-      "src/app/gpu/aurora-pass.ts": "02bb7c270ddb4afe2137ccaeb4f0ccaf207d04e0c4bd9f4b660664e03cc0ccf6",
+      "src/app/gpu/aurora-astra/bounds.ts": "54969bd0f006e697591f3d3a2e1de228c79797564da5d6e0e5b9a271f2061514",
+      "src/app/gpu/aurora-astra/excitation.ts": "ea2f10755a4a2b76d099d2c835414fef9d6901a6aed437272126ff829209a862",
+      "src/app/gpu/aurora-astra/eye.ts": "08bc98414a40f1c4a6b3b74b5da1d765cf6ecbbabb514d375f27467ba369d93d",
+      "src/app/gpu/aurora-astra/fling.ts": "0d6281d02a9bf21300279c9e2d8fab71c4f2055544e8a78808a079dbdb45fe16",
+      "src/app/gpu/aurora-astra/flow.ts": "78a0268fc02a42dd7b635f23f37a921727a0292010c4236fb7ad0131247fa875",
+      "src/app/gpu/aurora-astra/health.ts": "6c0cf8b8efea4a0cf49e9bd13c6a4d1ec11a54ed0a7cc7a421e6721b4b870f6f",
+      "src/app/gpu/aurora-astra/meter.ts": "5b8b5d889d695e2664523703d3a9d30e1fc41d0f51e347e2add4dd3ff0207b19",
+      "src/app/gpu/aurora-astra/mobile.ts": "68e8f248fbd8a5161f7e7182cf57fd4db7d1149975d3202e644b97d63f6ef026",
+      "src/app/gpu/aurora-astra/pace.ts": "df8f5abb29c97dd4a2ee7cbf51c75bee25a25d41c3f2e6df69cda48209cbd1c3",
+      "src/app/gpu/aurora-astra/precipitation.ts": "8112daed215abbda1cc780c0b57026476900d85011146d777b67c7b82eae908a",
+      "src/app/gpu/aurora-astra/rays.ts": "1d1573337fbd51aac4a212592ca66432b30fc35782caa746be2e29636facf67c",
+      "src/app/gpu/aurora-astra/relief.ts": "b5801363641de329768464b24d140d6452c47b8875cc974f714ec8973d948144",
+      "src/app/gpu/aurora-astra/sky.ts": "c7ba75d324b85943d4efffff2c664750ea78a9b0d70fc2e44f8462c29a259446",
+      "src/app/gpu/aurora-astra/switch.ts": "d5218c39989efb242f714740ed027cfe96f2dc1dc2a34d87a177b8b4eae6abd6",
+      "src/app/gpu/aurora-astra/volume.ts": "e5e465311177a6abb3e65b1d08976ebb05dad61e184dab55f154e2bde674dc0c",
+      "src/app/gpu/aurora-pass.ts": "652aa77d256d6585fe6e9f8e39a97bf7c9f0e89fac7de97d4e839374929cc9a7",
       "src/app/gpu/aurora-probe.worker.ts": "7182fcd0d2e5475fc9dfee272c783bd629f31f5ca89e416145507e91dc41036a",
       "src/app/gpu/cloud-pass.ts": "7ccbe20f0da33e46ee313456b007eb3c2023071734507b7179bfac229102c616",
       "src/app/gpu/display-upsample.ts": "33149ed66f7d8f7f4ac61a08c8aeca4c4a835702bbb37883cb08c316ffbf836c",
       "src/app/gpu/display-white-gl.ts": "57e03711fcba6888d7230546ade76b56e8c7445ea7b9e034061cd58eee8df9f4",
       "src/app/gpu/display-white-renderer.ts": "adfc04003cee386099f815953420d50107ed085f14113238de373682b5a2c5bb",
-      "src/app/gpu/feature-hooks.ts": "7ee06670db3931bfc7692697b0fbb8402ae8f3f20206cbf3b3b450a935296d19",
+      "src/app/gpu/feature-hooks.ts": "9c36d79a9b11c52289e27fcaf886f4eca04c4c3019bb3e642ce413c3814338d2",
       "src/app/gpu/film-defocus.ts": "934104a8b40d3fec0f4297066edfcfd4d949d59d5ceae4f9604755f748717dc5",
       "src/app/gpu/film-glare.ts": "446d88be96f4239e1ace4af77350c43c4d1c380ad9fed906bafd5bbdbb2cc96e",
       "src/app/gpu/film-models.ts": "60d97762ac52c58e6684bfdcfd29ca71744b4c3c2f4b34c73b25683c767be71e",
       "src/app/gpu/film-renderer.ts": "99cd43a4855d0dac650fcf5b0e66963933d969eb2b8d9f2d68dd142710fc19a8",
       "src/app/gpu/film-shaders.ts": "afa2dbd75df32fa3ea675879397456d4323d68769732777f9e21e7fc91d85630",
       "src/app/gpu/frame-hooks.ts": "411cdb3315330062bb08775c13b4a2491647ee53a201228bab38ba17549f48ef",
-      "src/app/gpu/gl-resources.ts": "31d4b5ef2c21ca0436eb3cd2cfab10416f03bd529cb7802478a8b4902011a839",
+      "src/app/gpu/gl-resources.ts": "143b458b8a5bc3a0de33cdd4d5bd3376429b07dbf73f254369015195d815163b",
       "src/app/gpu/grid-targets.ts": "409d10e5473df1db73e0263ff2a136d56188253f72c67f26853e9a6958a01a39",
       "src/app/gpu/horizon-state.ts": "8da69617589526bc3162c505c06143825b8f3d27f3fe08bb52a6be04231c1b9b",
       "src/app/gpu/lut-state.ts": "fe124e0e95c3044437239b40a477e46e83089d4c8c66f43420613cc5242a678f",
@@ -706,7 +725,7 @@
       "src/app/gpu/overlay-glyphs.ts": "d52946ad4a32b51d8821642d042a59093e08d6227089e112398dfcd5544d9b23",
       "src/app/gpu/pointing-shift.ts": "0b5f400724bae0431472ef2b4030e0297c4c48020e0df947547adbbb8718d8d1",
       "src/app/gpu/renderer-inputs.ts": "64f5f0d3e29fd4e45e424ebdb0898cd60cc58710ce1eea7ee5b5d01c9481eb35",
-      "src/app/gpu/renderer.ts": "8aaf2eb24b64e998063fcea60c326a7878e05a89c3187121ec61519dfa9b1822",
+      "src/app/gpu/renderer.ts": "c1d1353aa90b572c702804a06662b20e227af3e86dbc4115fcb26eb9a6bd42d9",
       "src/app/gpu/sampler-glsl.ts": "8677cbffe97f9137725060ce127d7c6061eb65be08d9fbaf8392cf587f04056f",
       "src/app/gpu/scene-source.ts": "8c6101e97f57e3eff6b52e41b6f490b456dc9385504ea56c06ad96033733105c",
       "src/app/gpu/shader-header.ts": "38bc26dfb7f135bade2cb0efb7136bd83ddf9b96e6b24f6f6e9b0218b3395baf",
@@ -732,14 +751,14 @@
       "src/app/gpu/zone-curtain/shaders.ts": "8df034cd6abe6067a0c44187692e4429e9d85276bd3ce1c096f8cf2d32354b04",
       "src/app/gpu/zone-curtain/sky-tile-decode.ts": "86855153f1520542cb5711b0425bc15194619e19523fcdd9ccb386fa495b8bda",
       "src/app/gpu/zone-curtain/spot-drag.ts": "ba49bf6b5693f12ed4489ea80bfb9111e845a565b9c72fe28a75a75528b7a110",
-      "src/app/gpu/zone-curtain/zone-curtain-pass.ts": "ecb575030f677fd8b73501f9f620bf0c60c3f0d10ccf4179f50af74d2d7883c4",
+      "src/app/gpu/zone-curtain/zone-curtain-pass.ts": "b6a1f21d9bdc3eb8b26f7de860e7f6b61351f8ab98330f9c124a503350ebc881",
       "src/app/gpu/zone-curtain/zone-curtain-raster.ts": "675d383db200a36721a02e047e427caa408a78296a338a0ffec5767597659108",
       "src/app/gpu/zone-curtain/zone-curtain.worker.ts": "b8d48032254b5d8d94d7eed3af3d93899c1413d29234e1c1f1b123189e29f25e",
-      "src/app/gpu/zone-curtain/zone-glue.ts": "481431c9d2db3edf3273bf69d29aa1c174ea26316d4db11a61f022ceebd8e24c",
+      "src/app/gpu/zone-curtain/zone-glue.ts": "7f03621421a428b74f1f5018ee534ac437fca019dc48e57e864b28f5c25c6439",
       "src/app/gpu/zone-curtain/zone-meter.worker.ts": "0648a54aaeef451e9e78d8557723a806a6169b2ddbdc062b393c0d34083d456f",
       "src/app/hosting.ts": "36b8960e87b65561322b70cda6699267ebac7b09502252332f121038973743b9",
       "src/app/i18n-data-en.ts": "294c6bf2e223ff76ab14a92737f75f7602500a8ed585cfc6feebf650359d410c",
-      "src/app/i18n-en.ts": "48156ae63a26a5bec2b87d4ef44fd0ace8494e7d58f5def11b52bcca5ce0b8b8",
+      "src/app/i18n-en.ts": "e1a479447b59eebbd1c4171ef6eefee04664464670c57aac32106bfac4cb80cc",
       "src/app/i18n.ts": "b7bc57b049398c1bf45b918f28e268e59fd5ce3b6ef39299801f111f6014ceda",
       "src/app/main.tsx": "b82c024fb500177376de44b3944fb788197da3706016926e54bdab3b3f0ba206",
       "src/app/offline.ts": "34748a7c492e143dfe05bcf83f7194a53b1751657d0a24ff916bc9731821fbf3",
@@ -777,7 +796,7 @@
       "src/app/sim/cloud-field.ts": "ea564460d4704b4acc534c064c3d3ae1186b907f7dc248829fb01685cabed1bb",
       "src/app/sim/cluster-profile.ts": "22a7241bea455c1cb16033c43dc30d068b5dc649e0a47a07b68cc7c934ce0794",
       "src/app/sim/compare.ts": "256fb6813a7e5737b4a233e6dcbe79541a6e9c0c8dcc34ba214194733a0fbf87",
-      "src/app/sim/controller.ts": "8710b93a6f90f523b7967136553e86c02db96f55ea3d0a6df47bdd87a259e9c4",
+      "src/app/sim/controller.ts": "cb5942b5c628cade42d3f7cb850bf3def35fb32698339f302484e8a2f050e081",
       "src/app/sim/data-names.ts": "1570b90b2c658cd19670247e7c2e37ce235701d9479ce498b955d63974b5c357",
       "src/app/sim/data-store.ts": "880787ac198dd4dc5db0da4b7aff93da61565df6e0442c5ad0a77db37f695bc8",
       "src/app/sim/data.ts": "4c19dcbb4288795c98485ce36e9f65678b4d5c40af38c655d6fc34f484b78590",
@@ -867,7 +886,7 @@
       "src/app/sim/verified-fetch.ts": "28fe56a044c54203ea6c55b1388e04e9c5df6bdb3ee1b6af6311c55cbfe2017b",
       "src/app/sim/view-sampling.ts": "4c91cf9bfdb30e793524da7e7747523a31146ae240ff1514a9876391ed649c20",
       "src/app/sim/visual-adaptation.ts": "89b4b9a830aba253c1be535ad5e400b179de3584c7608f314a5aa785b652b3c9",
-      "src/app/sim/visual-display.ts": "be8b22211e5a4f3321e8a87e0f8395c8b0e2a6722058f208fcdd4e5dfb8699ad",
+      "src/app/sim/visual-display.ts": "e42f6f03b5c251ef7dc28cc919ef3479284c1c81a75074d3935bd3cc8fef9393",
       "src/app/sim/wire-defaults-v16.json": "21c5fdf22212af8cb31a199b60750fb921a3ee07cd8f58eb80d6a167c5789a98",
       "src/app/sim/zone-curtain/arc-direction.ts": "98989a259421de5dd8bce29a649a5a6ca1684a866fae1ea8817e373dbcc8a205",
       "src/app/sim/zone-curtain/atlas-cadence.ts": "3611f4334612fb23294af0fab3cdd64937b851f783fd0798af38cc7c9a554d38",
@@ -899,7 +918,7 @@
       "src/app/sim/zone-curtain/worker-core.ts": "71548289c03701f8cb7bcf07e9dcbdf88300b376a092795e3e42f246f026f96f",
       "src/app/sky/ar-pose.ts": "0574d245069fae73afa920f0804df3b0bbd36886dd17271fe1b254183fd7c755",
       "src/app/sky/aurora-gate.ts": "af58598c7ce0da37b4faa2c64670a2ebec771cc0415229b6096e742e5d2ff7db",
-      "src/app/sky/aurora-motion.ts": "2247fa3973e277a30a0cb0753f611ba8250e443c9fac295964720861fdf543ee",
+      "src/app/sky/aurora-motion.ts": "debc55a8bf17446256c569af7093790bc80bf0ff6f4908626fcd6a8df2a7463c",
       "src/app/sky/camera.ts": "1f3f4a1d646e9bf0ed1f0b08dc016f65841c8bcbebd6766ab9e172dc7bce5643",
       "src/app/sky/catalog.ts": "3a2a5835da62f2b692bb3fa75284bee5a9f9b84399d86687493e8d0d6eebf8f8",
       "src/app/sky/constellation-index.ts": "5bd1ad71a121da1ee2e010fc461c433b88ef21d189b5bfe61a0a77142e8d654e",
@@ -964,7 +983,7 @@
       "src/app/state/ui-slice.ts": "6c41a5393281db4656ccc13587710316764b871397a5a9605c39b60147221b59",
       "src/app/store.ts": "8a44705d0b6a832cc8f638d154d660c61d0589b78e8240d7cd3335c66764a4f5",
       "src/app/sw-client.ts": "a06838e0bf6dc32932ce56184477fdf89fc1e4f7f30562ad7ec178f042c07c87",
-      "src/app/transient-probe-run.ts": "841e80ca95506faf2469161fcc444c50264e1f1217aa7895c6fd48581101fad8",
+      "src/app/transient-probe-run.ts": "3bdca06891bf0baae61c66e2c8ac2da61635b6c7d18f6ab8f0cb7ee6bfd6321b",
       "src/app/ui/achievements.css": "04779b76708cdb7634cf4b6dd965082a4ca25e03de2346ce10d90891807d4af9",
       "src/app/ui/Achievements.tsx": "6949b515a37201c43444310b0d0697cedce59ed9443763ca9a3d1cc217bf28d9",
       "src/app/ui/app-notices.css": "1f8cc2d75fb8879ffde3332049c0270e169c342ad135abb73b7f0fe7b96581e6",
@@ -988,7 +1007,7 @@
       "src/app/ui/Eyepiece.tsx": "f4aacbcff4d42c7dbe19bfe3550d96b2c4a1a4e58485272d6d02618e5306639f",
       "src/app/ui/fallback.css": "8efa14085dfe69134ce6f3b655e8b2316696283f859db9cb97698d336de403c9",
       "src/app/ui/Fallback.tsx": "34b9977240a90005391952aed6a2ed651cad184d0d0d52f3d8ed2d2f2c6f1332",
-      "src/app/ui/FeatureFailure.tsx": "ec38ba710b51b025d456c72bf94e0d62a3df87e0344d8c1eda366f0afcb761f5",
+      "src/app/ui/FeatureFailure.tsx": "b1328333a3d6c92182a4a9510057a11c05a46685df17aa14a29ed28009342e27",
       "src/app/ui/feel-react.ts": "dede0e1edb0471796faa15f101d1388b33ad3c24601f91c4aa3c124239878d45",
       "src/app/ui/feel.css": "61c718c28d791ddde2a1b961833c614d17ca9926a75dfd7668feabf267c18af7",
       "src/app/ui/feel.ts": "567755637a969c32dc105ff472d2d78ef3ff68b242ce40058b1777717a0d208c",
@@ -1155,7 +1174,7 @@
       "src/app/ui/VerifyPanel.tsx": "46d758871ffad8ee483afd5c03d04f67958861a7390a177e56a695e09996b4d9",
       "src/app/ui/wechat-reward.png": "67f6c0b8841ac862dc682f8d45af3b835d7900dbb1a2d34c5160ea1927b6bc58",
       "src/app/ui/zone-diag-log.ts": "699f8f1ad915e398548c83b131e04aee99f296c6b1ae865be17bad92c721b505",
-      "src/app/ui/ZoneHint.tsx": "16810dbebe2380e196eae276cd8b77d7249966471a4a16f6839fcbd4637feb19",
+      "src/app/ui/ZoneHint.tsx": "8460ed259e26bab673149e0666359a86fe5393e0205898cdd1d6498173a21c80",
       "src/app/ui/ZoneStatsPanel.tsx": "c5733782e153a130ab4b16433ef0d42c6355a315c8c276fb806b0bdb48258090",
       "src/app/ui/zoom-badge.tsx": "504ef7fcfef7dd596d24bf8825fed2dca718bfcb0cc5923408f6b48cf251a642",
       "src/app/urlsync.ts": "1edc01b44bc69cad4bb1706f86393b1f216d57d86e76e3b43ac323f5d3c2b4ce",
@@ -1247,7 +1266,7 @@
       "src/ui/spectra-main.ts": "6d6849fc911de25c0799c7fd056b3e347f243b5abf5249c4c0530392c165d6a3",
       "src/ui/spectra.css": "182d1b7d359b1b9a66e63de060e0f4bb251ab687f7e72ef9df385158908d5a18",
       "src/ui/style.css": "a775480d8afe8a50fb68d624735e01ed75447a3f870c61332ac6046ee9bbbb6b",
-      "vite.app.config.ts": "edb431a42af217567d0855e5cc6d7df2342fda0f90138e4295e9264ea7de89fb",
+      "vite.app.config.ts": "dae1889f16b2e5d50d7a3152ba4c4ed5c3e002c740f9437b2198ed10f9035fb6",
       "vite.config.ts": "78a24bee579ba0322c6615666676ca160dc42be03b1bf8358b5d0987e3a2636c"
     }
   },
@@ -1276,15 +1295,15 @@
     },
     "about-en.html": {
       "bytes": 20390,
-      "sha256": "984fabab4e723c814bfb162cad1e3a4222e85b0afeda6882cadba1d8e0bb45ff"
+      "sha256": "a421303104724d58dc371ac5d41fd5c7dd48e37a2bac3f8b3a3bf2d141f4a267"
     },
     "about.html": {
       "bytes": 19083,
-      "sha256": "ca8b358f5118f7739fbd3b1ffc769a35c15b14112f8bb6817603311d48d453de"
+      "sha256": "776afb890c3fe632f285cffc28c83c695dda5efde60624973ff2c300a9b13ffc"
     },
     "app.html": {
       "bytes": 9264,
-      "sha256": "ed0aad6fd6dea18d1fb7094f51ad5fec97354ecbd0ad7b1d55b2b65dcc7052af"
+      "sha256": "c292c48ba31e8afd5cb8dbaebc1d0ec42dccfb49a2859d83c10da209ec82c4b6"
     },
     "app.webmanifest": {
       "bytes": 808,
@@ -1298,53 +1317,53 @@
       "bytes": 7704,
       "sha256": "bc946b8939f3445c1a0e5310860da4e07271a715d7c02ee039c8139ac53671d3"
     },
-    "assets/FilterBench-DTzaAERj.js": {
+    "assets/FilterBench-D7clI82n.js": {
       "bytes": 18821,
-      "sha256": "7037a23f5b8648d02bd298e4f289682c09b6c112d98c89054537aee995cf1bea"
+      "sha256": "d963439feb0ffa2a6f34f01d74268f9004c302b932ed76af1605a1de97aac8d2"
     },
-    "assets/GearAdvice-BoE5lmia.js": {
+    "assets/GearAdvice-BoIPtiCS.js": {
       "bytes": 14504,
-      "sha256": "a119255122bb767ff8bf9e8eae3bfbb4f1509c8c3ffa8934bd17a5de6364ef20"
+      "sha256": "9d50cc3e6c50f280d7a5fd00782b4abcb0f2768f57fbb55a260190b2698d3a93"
     },
-    "assets/GlobalSettings-UrM_1NuW.js": {
+    "assets/GlobalSettings-DD7ISNw_.js": {
       "bytes": 17775,
-      "sha256": "7b36fb2441bf44a2e65876677d63f5cb9121329a1a0da525b8cd15f1701a39f1"
+      "sha256": "46892e3b80aca4fdd00f5fc099883e8b63b72c429eb22e53c6dc336c45c73e5d"
     },
     "assets/HelpDrawer-DgEe-A68.css": {
       "bytes": 340,
       "sha256": "c70ec78f8231da0c18714c2250b74d7d3e6d28727483f257effb6612056660f5"
     },
-    "assets/HelpDrawer-Fd7z8laJ.js": {
+    "assets/HelpDrawer-Dy7MpnHr.js": {
       "bytes": 1698,
-      "sha256": "6e34305637438fb12a24b1c40bc06f78f820fa2aabce8e8c4bfbf183206354a0"
+      "sha256": "2b9b47891b35f4f7aeb7a1a9dcbf339b88cbe6921ddc8b17b8b5739231410cfe"
     },
-    "assets/Onboarding-BOwf2HD1.js": {
+    "assets/Onboarding-sxU5N-nC.js": {
       "bytes": 15242,
-      "sha256": "e6788188ce8a17a85a9cbf1e0519318d33b0de0bb79d6e83247f4b1a29de3515"
+      "sha256": "37c46512cf5b971d79dc2f6dcec4c2eebd9a409ef46513bb18c9e2da8feaaaa8"
     },
-    "assets/SkyAssistSettings-CLrpXD-F.js": {
+    "assets/SkyAssistSettings-BrTEokIx.js": {
       "bytes": 6146,
-      "sha256": "47bb0836e364222d66005ee3d553f8984b6ae96316faf375e5d4b7b6359895f7"
+      "sha256": "43ae844f29439ea3dd0824757039563f0b886e09b340a3c8b430c1c052f53d5a"
     },
-    "assets/SkyAtlasDrawer-4agLV3zp.js": {
+    "assets/SkyAtlasDrawer-CAz3Gzej.js": {
       "bytes": 104336,
-      "sha256": "e2d95ba52d775667ed09c8b2aed065bb2c7d323f69a501af9e378cdaa31b6f74"
+      "sha256": "7da1aad03615318924da189b003725d67195f6441dc476a3819a313aff096c7f"
     },
-    "assets/TransientControls-DKnQIz1V.js": {
+    "assets/TransientControls-DKudd9eG.js": {
       "bytes": 9799,
-      "sha256": "cf91dff8f6fb6caccfe5ca4eadbb2f0c6af3a24c7d9cd2067c2377a76b505afb"
+      "sha256": "159d9bfa284bcf7b4b11714ded0e96f88d27427b574938664ba48287c26b6e2c"
     },
-    "assets/VerifyPanel-_DUaelUo.js": {
+    "assets/VerifyPanel-BQZcyN5y.js": {
       "bytes": 26285,
-      "sha256": "b240995ad4b7c2b773b62a60b2e0f0206fcc9d576788d618699abcb307c6152d"
+      "sha256": "f3f93a755fa7e61518f8c3f30cb5ea4a970e2226c8f4c1541511dfcd7c8ca01d"
     },
-    "assets/ZoneHint-CBc8_wWc.js": {
-      "bytes": 12087,
-      "sha256": "70a33525b101265ba3415d9d4644a9da0eda8f839196f37fffc0001eafa08f11"
+    "assets/ZoneHint-V6bXGyH-.js": {
+      "bytes": 12103,
+      "sha256": "d88cd806f2428535d8127890478f35a609f38f3a02dbcc4b2bb99488cbcc6c8e"
     },
-    "assets/app-CsThORjh.js": {
-      "bytes": 11980,
-      "sha256": "68abf405ad5ab273194be56f50879ac00b270b9cb08953de9321a5b764b24ece"
+    "assets/app-Db7koSo0.js": {
+      "bytes": 12083,
+      "sha256": "80789147cf36127b47acc9c5befb75a636aa441dfefca1e8a80938756454c483"
     },
     "assets/arch-DzdPvdEh.webp": {
       "bytes": 87572,
@@ -1386,9 +1405,9 @@
       "bytes": 17444,
       "sha256": "86b14e361bce09e82e4231f5461e663485f96633040750f58ff15fecf910f4a5"
     },
-    "assets/aurora-probe.worker-QTZtnVZO.js": {
-      "bytes": 245665,
-      "sha256": "f39a3e07de791d0b6e15a4c514d771ff7300d2ec4be3ac21234f66329e40bdb5"
+    "assets/aurora-probe.worker-ChKJ_kM3.js": {
+      "bytes": 245764,
+      "sha256": "38fa4b90a0f2c451c2b6b9912709f72c9288432ce1d51a6a163b1da54d6f46f1"
     },
     "assets/aurora-thumb-BlYuAPGa.webp": {
       "bytes": 1362,
@@ -1398,9 +1417,9 @@
       "bytes": 50210,
       "sha256": "b19c5243d19e015e590f8dae652642a15d030342e1ddea2c180eca1c3f681589"
     },
-    "assets/axis-response-Bp8t_QJt.js": {
+    "assets/axis-response-S8FWiw0f.js": {
       "bytes": 352,
-      "sha256": "e9a32ccc0338abca4575eb2da2fcd97791d1016bad801e1560da42ce528a4d56"
+      "sha256": "fce0563e175e3582464838690348ee30e5ca7c2c2a81eee56c04ba94464b8486"
     },
     "assets/barnard-C-ju_jF5.js": {
       "bytes": 10308,
@@ -1418,9 +1437,9 @@
       "bytes": 76684,
       "sha256": "8b4eea82a714fdf2d6ffb312aeaa3417f0a89cd76d2d77c362de20d26a3ac375"
     },
-    "assets/boot-QzSNTDJP.js": {
-      "bytes": 1391398,
-      "sha256": "db07f57a5283f439f2df43e2f670d66a4bcd2ed2939aa972f98b91dedb6523a9"
+    "assets/boot-DYYZys_D.js": {
+      "bytes": 1395119,
+      "sha256": "8071a709bb0089780f3bcf131aa5b33e1452287c91adfdcb2a04b923e6dc34de"
     },
     "assets/boot-UowZQFb2.css": {
       "bytes": 166373,
@@ -1474,9 +1493,9 @@
       "bytes": 36692,
       "sha256": "5ca3de5a6a091d50d80c402328227d3b70451b3add601d43951086dc059227f8"
     },
-    "assets/changelog-KKG4PY5O.js": {
-      "bytes": 22897,
-      "sha256": "387a9775f9f91d9e67c2e0caa625429994b267e3a3e15876cbd8eeae6ffaecec"
+    "assets/changelog-BC8waDeG.js": {
+      "bytes": 23011,
+      "sha256": "3be850751ad90e53e3d7daca36eded8149aabf5421fdc70dffbfd86a38e91c8b"
     },
     "assets/chinese-sky-pIDx2dcP.js": {
       "bytes": 173158,
@@ -1494,9 +1513,9 @@
       "bytes": 6636,
       "sha256": "9b0f95054ed7e1d989978037611bee4cd4778100aa11c51047b09bd23d247bc7"
     },
-    "assets/constellations-CqluKC0X.js": {
+    "assets/constellations-C2LrmSbo.js": {
       "bytes": 56211,
-      "sha256": "d23abcdc28f2d760aa999ee389b0875bb8efc07006835a0a7b0a31f49bcd4900"
+      "sha256": "b6fe086021540aa17ad15a253ac8d5b5ebae87b6d87d8f5099f8c3f4fec45454"
     },
     "assets/crescent-DDbD-QLr.webp": {
       "bytes": 8314,
@@ -1530,9 +1549,9 @@
       "bytes": 7098,
       "sha256": "7d6067f3a1b7b6b1d4df2dd2013f6ef06b25ab0597de02300c708bf023bc59eb"
     },
-    "assets/error-log-3ZTv0giD.js": {
+    "assets/error-log-da45c38B.js": {
       "bytes": 2568,
-      "sha256": "d44f80198a6bbe94d1f469406d31311fc278debf2d8a07f498494ea9fb35db22"
+      "sha256": "ee0e2faf4f089d03b7cce7cfa649219b44fec105a2fd3aa0ed4709a0679c2903"
     },
     "assets/fader-CZbC3Y76.webp": {
       "bytes": 2530,
@@ -1642,17 +1661,17 @@
       "bytes": 7220,
       "sha256": "cfd976600f7b667a7f0f28d8b6891697cd1c3ac7ee48ebaaf7f2e0d561c22a3f"
     },
-    "assets/hosting-Bjn69Cvk.js": {
+    "assets/hosting-CU8kAcOi.js": {
       "bytes": 13582,
-      "sha256": "674b72db5c10c377c46c5889bb9948dd0b923c08f9a7faa6db3f496c13e2a9a2"
+      "sha256": "b956106ed0f9a72ca8ac6dd4ecf1f473cf54ab4cf6c273bf43f6503a1e2fa4b9"
     },
     "assets/i18n-data-en-B_sKNCI4.js": {
       "bytes": 42828,
       "sha256": "6e3cadaa20afafb43bf352abeec8b9a0589cb1d1912804af38b801af90c1a66a"
     },
-    "assets/i18n-en-DtWWbele.js": {
-      "bytes": 313828,
-      "sha256": "87338fad5ffe1b1bf5b15a610302bf9b25d4232d8f934d4319f3990ff3e7c53c"
+    "assets/i18n-en-uu2z-54Q.js": {
+      "bytes": 314343,
+      "sha256": "b99cc21ba41935c2cd0cf7eb08852b7283b5888273b5737c399b4c8eba123ca4"
     },
     "assets/ibm-plex-mono-latin-400-DMJ8VG8y.woff2": {
       "bytes": 14708,
@@ -1714,9 +1733,9 @@
       "bytes": 4282,
       "sha256": "17bfadde10e1614611be84d80ebbdcb14b11637e57658ca792e4e4d5f7bfc504"
     },
-    "assets/lessons-RF0crTJH.js": {
+    "assets/lessons-C0YAaBAW.js": {
       "bytes": 16480,
-      "sha256": "7c3494a842a3ccac9217b170a923ed0c67ff74df47066fc23085c9a8d76c7468"
+      "sha256": "5cda499dc3f35d057e4fb273ade2be448fb198f1c0d92e299e6d223f2230433c"
     },
     "assets/levels-DSHw-U5s.js": {
       "bytes": 4103,
@@ -1998,9 +2017,9 @@
       "bytes": 48438,
       "sha256": "c979dfce90fc62f777c042a05fa854d1f42a15b454cc50289a238a386a8f99bf"
     },
-    "assets/sky-tile-decode-D_ebNPhy.js": {
+    "assets/sky-tile-decode-Ok06dnW3.js": {
       "bytes": 10251,
-      "sha256": "f682212d0a99046e0c82812aa7490d3a99257fcca3ae244505e3b4c47e255a7d"
+      "sha256": "cb09816e62cd910a9d2347891a54dcee5e4aa56fdc42a943e124ea41b13f7480"
     },
     "assets/sky-worker-BCAnpboZ.js": {
       "bytes": 22661,
@@ -2010,21 +2029,21 @@
       "bytes": 1440,
       "sha256": "76a0b7c69d7467f16febb03a1fa4e5038c0b5c803f7e4576d789a43c609acccd"
     },
-    "assets/snapshot-card-vSEl5Bsw.js": {
+    "assets/snapshot-card-DFEx4FL6.js": {
       "bytes": 6272,
-      "sha256": "af86613c9b540c5170ca09485267568c75aa392f373841ab1833b1d11eed379f"
+      "sha256": "4a42b6105c613179205f665f8bfc058eeb8694d9310b7b166d0191ef8a1f5c42"
     },
-    "assets/snapshot-sheet-B53zC7cy.js": {
+    "assets/snapshot-sheet-B9fT_nFy.js": {
       "bytes": 61511,
-      "sha256": "dc6f106745dd4c8bef440f894cd158637cbce6f485f1157154f7cd818e419a07"
+      "sha256": "7ccb57e8cbb766cea3e47d07801c87f67b9cd6fa000cf9be4474fe5610d185f9"
     },
-    "assets/snapshot-station-1P_rhQWx.js": {
+    "assets/snapshot-station-EBdp0ehy.js": {
       "bytes": 21409,
-      "sha256": "c4b3ec337cca37d7200ede2816b161471f04377d8f880017b00d1a49ef4d59c4"
+      "sha256": "ab215696919ad59e6f4b2d1ae1a9709a48bd466f815793b9a388e57e54d779ce"
     },
-    "assets/spectral-worker-tb937qSv.js": {
-      "bytes": 88473,
-      "sha256": "238cdde24004c90de00434760714c17b8ca545239bf75a1d3e21cdf2ae95abc7"
+    "assets/spectral-worker-C6ZwQyfi.js": {
+      "bytes": 88572,
+      "sha256": "bd2a8aba4a5229670f893226d61ce5580be9f5995e6d8e444379e629231e28dc"
     },
     "assets/sprites-B3ap8AWP.webp": {
       "bytes": 24994,
@@ -2070,9 +2089,9 @@
       "bytes": 7368,
       "sha256": "3242883684598aa5f63cddda116d6b28d26d023e26c4411fed0969296b4565f9"
     },
-    "assets/transient-probe-CmBs3hUg.js": {
+    "assets/transient-probe-C8A0E4A_.js": {
       "bytes": 21050,
-      "sha256": "175803d705fe7ef7c8c8301672d5470e31eb0793da885371dffd571171ac9410"
+      "sha256": "1a0ee448b79cc12d51133c81cf841e321161a80570a418a52f4baacf119be388"
     },
     "assets/veil-BK6U26Cl.webp": {
       "bytes": 43042,
@@ -2106,13 +2125,13 @@
       "bytes": 78511,
       "sha256": "7701269acca9a69deee307cf167aee9fd3385461ec149063f3d8f865e6a249a8"
     },
-    "assets/zone-glue-Bl5IBSEf.js": {
-      "bytes": 145651,
-      "sha256": "e1168b9c5abd346e4d4a77f79cc26d2750bee2a46d699df0b8bf2a4148d495d0"
+    "assets/zone-glue-BxcND2YA.js": {
+      "bytes": 204014,
+      "sha256": "540ed50252c7936e19afe9b48226fca5747d225eb335fef8ca7767bd0759aafd"
     },
-    "assets/zone-meter.worker-gndc7zrB.js": {
-      "bytes": 162398,
-      "sha256": "ec0d85ef9a0397826ced4ef3d5d27e511c8710337aff102b86966e2988e0caca"
+    "assets/zone-meter.worker-D1vu8_A_.js": {
+      "bytes": 162748,
+      "sha256": "4f43ca7fb99860980663af099d20259fa6cc503f8668e1ab50546906fad7185d"
     },
     "data/atlas10/helix-detail.deb61bfce5a5c097.bin.gz": {
       "bytes": 4711589,
@@ -30460,11 +30479,11 @@
     },
     "product.json": {
       "bytes": 192,
-      "sha256": "ac056ad1592fc7b5e3e839588c1f8e9424e5d5918d112b6df6753781936ebe7a"
+      "sha256": "b04899b048d4e0b3dc3ca15cb023ea1bc26919fca45d9c2fe6feb831d3252d04"
     },
     "selftest.html": {
-      "bytes": 723766,
-      "sha256": "b5d7796b178994d6203080f59a99c19a14950a3709f250d9ad8b193cf9f2f38a"
+      "bytes": 786379,
+      "sha256": "f13a0e3c51aa5c3e30184960feaec71f45f78f2ef266f681eb2318bac3966258"
     },
     "share-card.jpg": {
       "bytes": 113298,
@@ -30472,9 +30491,9 @@
     },
     "sw.js": {
       "bytes": 25350,
-      "sha256": "5cff8720a0adcf7dae6ea72863496ec1cd20c454e2e64ce45af3246ea512a904"
+      "sha256": "25593eec8ba968b54adc71691113b33eb355180ae2942f98cef91c7b1849ee50"
     }
   },
-  "artifactSha256": "11acb4d09e5c5f200fabd825577bbc076a49ac24065059a6ae48ebcd39a18c27",
-  "buildId": "76a4c3aab37c440a1d62310dc5158c9eb1f545a943ceb97d4c6b0d28685e6ed3"
+  "artifactSha256": "0aad563597f314f8c011f2771ec6d8e05abb65fe2188baec75d657a34446011b",
+  "buildId": "a7cff05a226b5e44b16be09b4cc0ebd9cf307387f11e855e1e68935c780a8a56"
 }
